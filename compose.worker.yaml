@@ -70,7 +70,7 @@ services:
       VLLM_DSPARK_REPLICATE_MARKOV_W1: "1"
       ASYNC_SCHED: ${ASYNC_SCHED:-1}
       # ---- model / serve ----
-      MODEL_PATH: ${MODEL_PATH:-deepseek-ai/DeepSeek-V4-Flash-DSpark}
+      MODEL_PATH: ${MODEL_PATH:-deepseek-ai/DeepSeek-V4-Flash-0731}
       SERVED_MODEL_NAME: ${SERVED_MODEL_NAME:-deepseek-v4-flash}
       PORT: ${PORT:-8100}
       GPU_MEM: ${GPU_MEMORY_UTILIZATION:-0.85}
